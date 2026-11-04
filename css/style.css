@@ -529,6 +529,14 @@ h2 {
   font-size: 1.1rem;
 }
 
+.unterschrift {
+  display: block;
+  width: 260px;
+  max-width: 70%;
+  height: auto;
+  margin-top: 8px;
+}
+
 .qualifikations-badge {
   width: 90px;
   height: 90px;
