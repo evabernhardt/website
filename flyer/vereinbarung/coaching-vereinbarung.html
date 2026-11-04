@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <title>Coaching-Vereinbarung — Eva Bernhardt Familiencoaching</title>
+  <style>
+    @page { size: A4; margin: 0; }
+    *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+      font-weight: 300;
+      font-size: 10pt;
+      line-height: 1.5;
+      color: #3a3a3a;
+      background: #f5f0eb;
+    }
+
+    .sheet {
+      width: 210mm;
+      height: 297mm;
+      position: relative;
+      overflow: hidden;
+      background: #f5f0eb;
+      padding: 12mm 16mm 0;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .leaf {
+      position: absolute;
+      bottom: -10mm; right: -6mm;
+      width: 55mm; height: 88mm;
+      opacity: .06;
+      pointer-events: none;
+    }
+
+    /* Kopf */
+    .head {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      margin-bottom: 5mm;
+    }
+    .head img { height: 70px; width: auto; display: block; }
+    .head .meta { text-align: right; font-size: 8pt; color: #888; line-height: 1.6; }
+
+    .accent {
+      width: 18mm; height: 3px; border-radius: 2px;
+      background: #1A6B6E; opacity: .3;
+      margin-bottom: 4mm;
+    }
+
+    h1 {
+      color: #1A6B6E;
+      font-weight: 300;
+      font-size: 22pt;
+      letter-spacing: -0.3px;
+      line-height: 1.2;
+      margin-bottom: 4mm;
+    }
+
+    /* Karten */
+    .card {
+      background: #fff;
+      border-radius: 10px;
+      padding: 5mm 7mm 5mm;
+      margin-bottom: 4mm;
+      box-shadow: 0 1px 3px rgba(0,0,0,.04);
+      position: relative;
+      z-index: 1;
+    }
+    h2 {
+      color: #1A6B6E;
+      font-weight: 400;
+      font-size: 12.5pt;
+      margin-bottom: 1mm;
+      display: flex;
+      align-items: center;
+      gap: 3mm;
+    }
+    h2 .num {
+      display: inline-flex; align-items: center; justify-content: center;
+      width: 6.5mm; height: 6.5mm; border-radius: 50%;
+      background: rgba(26,107,110,.1);
+      font-size: 9pt; font-weight: 500;
+    }
+
+    /* Felder */
+    .row { display: flex; gap: 8mm; }
+    .row + .row { margin-top: 2.5mm; }
+    .field { flex: 1; }
+    .field.narrow { flex: 0 0 35mm; }
+    .line {
+      height: 8mm;
+      border-bottom: 1px solid rgba(26,107,110,.35);
+    }
+    .line.tall { height: 18mm; }
+    .label {
+      font-size: 7.5pt;
+      color: #888;
+      letter-spacing: .3px;
+      text-transform: uppercase;
+      margin-top: 1.2mm;
+    }
+
+    /* Einwilligung */
+    .consent p { margin-bottom: 3mm; }
+    .inline-line {
+      display: inline-block;
+      width: 62mm;
+      border-bottom: 1px solid rgba(26,107,110,.35);
+      margin: 0 1mm;
+    }
+    .purposes { display: flex; gap: 3mm; flex-wrap: wrap; margin: 1mm 0 4mm; }
+    .chip {
+      font-size: 8.5pt;
+      color: #1A6B6E;
+      background: rgba(26,107,110,.08);
+      border-radius: 20px;
+      padding: 1mm 4mm;
+    }
+    .accept {
+      padding: 3mm 4mm;
+      border-left: 3px solid rgba(26,107,110,.35);
+      background: #faf7f4;
+      border-radius: 0 6px 6px 0;
+      margin-bottom: 3mm;
+    }
+    .sign { margin-top: 2mm; }
+
+    /* Fuß */
+    .footer {
+      margin-top: auto;
+      padding: 4mm 0 6mm;
+      border-top: 1px solid rgba(26,107,110,.14);
+      display: flex;
+      justify-content: space-between;
+      font-size: 8pt;
+      color: #888;
+      position: relative;
+      z-index: 1;
+    }
+    .footer strong { color: #1A6B6E; font-weight: 400; }
+  </style>
+</head>
+<body>
+<div class="sheet">
+
+  <svg class="leaf" viewBox="0 0 100 160">
+    <path d="M 50 160 C 10 120, 5 50, 50 10 C 58 5, 64 15, 58 40 C 48 80, 48 125, 50 160 Z" fill="#1A6B6E"/>
+    <path d="M 60 160 C 95 130, 100 70, 70 45 C 64 41, 62 48, 64 60 C 68 90, 65 130, 60 160 Z" fill="#1A6B6E"/>
+  </svg>
+
+  <div class="head">
+    <img src="../../assets/images/logo.svg" alt="Eva Bernhardt Familiencoaching">
+    <div class="meta">
+      Eva Bernhardt · Familiencoaching<br>
+      info@eva-bernhardt.de · 0176 3259 4722
+    </div>
+  </div>
+
+  <div class="accent"></div>
+  <h1>Coaching-Vereinbarung</h1>
+
+  <!-- 1 Kontaktdaten -->
+  <section class="card">
+    <h2><span class="num">1</span>Kontaktdaten</h2>
+    <div class="row">
+      <div class="field"><div class="line"></div><div class="label">Name</div></div>
+      <div class="field"><div class="line"></div><div class="label">Familienname</div></div>
+    </div>
+    <div class="row">
+      <div class="field"><div class="line"></div><div class="label">Straße</div></div>
+    </div>
+    <div class="row">
+      <div class="field narrow"><div class="line"></div><div class="label">PLZ</div></div>
+      <div class="field"><div class="line"></div><div class="label">Ort</div></div>
+    </div>
+    <div class="row">
+      <div class="field"><div class="line"></div><div class="label">Telefon</div></div>
+      <div class="field"><div class="line"></div><div class="label">E-Mail</div></div>
+    </div>
+  </section>
+
+  <!-- 2 Vergütung -->
+  <section class="card">
+    <h2><span class="num">2</span>Vergütung</h2>
+    <div class="row">
+      <div class="field"><div class="line"></div><div class="label">Stundensatz</div></div>
+    </div>
+    <div class="row">
+      <div class="field"><div class="line"></div><div class="line"></div><div class="label">Zahlungsvereinbarung</div></div>
+    </div>
+  </section>
+
+  <!-- 3 Datenerfassung -->
+  <section class="card consent">
+    <h2><span class="num">3</span>Einwilligung</h2>
+    <p>
+      Ich,<span class="inline-line"></span>, stimme zu, dass meine/unsere Daten im Rahmen
+      meines Familiencoachings erfasst und für die folgenden Zwecke genutzt werden:
+    </p>
+    <div class="purposes">
+      <span class="chip">Falldokumentation</span>
+      <span class="chip">Kommunikation</span>
+      <span class="chip">Rechnungsstellung</span>
+    </div>
+    <p class="accept">Die oben eingetragenen Zahlungsbedingungen sind akzeptiert.</p>
+
+    <div class="row sign">
+      <div class="field narrow" style="flex-basis:50mm;"><div class="line"></div><div class="label">Ort, Datum</div></div>
+      <div class="field"><div class="line"></div><div class="label">Unterschrift Coachee / Erziehungsberechtigte</div></div>
+    </div>
+    <div class="row">
+      <div class="field narrow" style="flex-basis:50mm;"><div class="line" style="height:12mm;"></div><div class="label">Ort, Datum</div></div>
+      <div class="field">
+        <div class="line" style="height:12mm;position:relative;">
+          <img src="../../assets/images/unterschrift.png" alt="Unterschrift Eva Bernhardt"
+               style="position:absolute;left:2mm;bottom:0.5mm;height:10mm;width:auto;">
+        </div>
+        <div class="label">Unterschrift Eva Bernhardt, Familiencoachin</div>
+      </div>
+    </div>
+  </section>
+
+  <div class="footer">
+    <span><strong>Eva Bernhardt</strong> · Familiencoaching</span>
+    <span>eva-bernhardt.de</span>
+  </div>
+
+</div>
+</body>
+</html>

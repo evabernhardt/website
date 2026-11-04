@@ -70,5 +70,14 @@ echo "=== Eltern-Aushang 2 (emotionaler Einstieg) ==="
   "file://$(pwd)/aushang/eltern-aushang-2.html" 2>/dev/null
 echo "  -> aushang/eltern-aushang-2.pdf"
 
+# --- Coaching-Vereinbarung (DIN A4 hochkant) ---
+echo "=== Coaching-Vereinbarung (A4) ==="
+"$CHROME" \
+  --headless --disable-gpu \
+  --print-to-pdf="vereinbarung/coaching-vereinbarung.pdf" \
+  --print-to-pdf-no-header --no-pdf-header-footer \
+  "file://$(pwd)/vereinbarung/coaching-vereinbarung.html" 2>/dev/null
+echo "  -> vereinbarung/coaching-vereinbarung.pdf"
+
 echo "=== Fertig! ==="
 echo "PDFs liegen in: $(pwd)/falt/ und $(pwd)/aushang/"
