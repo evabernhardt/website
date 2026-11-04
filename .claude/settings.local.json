@@ -17,7 +17,21 @@
       "Bash(done)",
       "Bash(for:*)",
       "Bash(ls:*)",
-      "Read(//Users/evabernhardt/dev/eva-bernhardt.de/assets/images/**)"
+      "Read(//Users/evabernhardt/dev/eva-bernhardt.de/assets/images/**)",
+      "Bash(git add:*)",
+      "Bash(git commit:*)",
+      "Bash(git push:*)",
+      "Bash(chmod:*)",
+      "Bash(/Users/evabernhardt/dev/eva-bernhardt.de/flyer/generate.sh:*)",
+      "Bash(bash generate.sh:*)",
+      "Bash(npm install)",
+      "Bash(/opt/homebrew/bin/node --version)",
+      "Bash(/opt/homebrew/bin/npm --version)",
+      "Bash(/opt/homebrew/bin/npm install)",
+      "Bash(/opt/homebrew/bin/npx playwright install webkit chromium)",
+      "Bash(/opt/homebrew/bin/npm test)",
+      "Bash(/opt/homebrew/bin/npm test -- --project=webkit --project=chromium)",
+      "Bash(node generate-pdfs.js)"
     ]
   }
 }
