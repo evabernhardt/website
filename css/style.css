@@ -785,8 +785,35 @@ h2 {
     max-width: 100%;
   }
 
+  /* Mobile: kleines Foto rechts neben der Überschrift,
+     damit der Kontakt-Button ohne Scrollen sichtbar ist */
+  .hero {
+    padding: 24px 0 32px;
+  }
+
+  .hero-inner {
+    grid-template-columns: minmax(0, 1fr) min(120px, 30vw);
+    grid-template-areas:
+      "title image"
+      "subtitle image"
+      "lead lead"
+      "button button";
+    gap: 0 20px;
+    align-items: start;
+    text-align: left;
+  }
+
+  .hero-text {
+    display: contents;
+  }
+
+  .hero-text h1 { grid-area: title; font-size: clamp(1.6rem, 8vw, 2rem); }
+  .hero-subtitle { grid-area: subtitle; font-size: 1rem; margin-bottom: 0; }
+  .hero-lead { grid-area: lead; margin-top: 16px; }
+  .hero-text .btn { grid-area: button; justify-self: start; }
+
   .hero-image {
-    order: -1;
+    grid-area: image;
   }
 
   .angebot-grid {

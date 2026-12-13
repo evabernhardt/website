@@ -51,8 +51,8 @@ test.describe('Burger-Menü — Mobile', () => {
   test('alle Nav-Links sind im geöffneten Menü sichtbar', async ({ page }) => {
     await page.locator('.burger').click();
     const links = page.locator('#main-nav a');
-    await expect(links).toHaveCount(5);
-    for (let i = 0; i < 5; i++) {
+    await expect(links).toHaveCount(6);
+    for (let i = 0; i < 6; i++) {
       await expect(links.nth(i)).toBeVisible();
     }
   });
@@ -75,8 +75,8 @@ test.describe('Burger-Menü — Desktop', () => {
 
   test('alle Nav-Links sind sichtbar', async ({ page }) => {
     const links = page.locator('#main-nav a');
-    await expect(links).toHaveCount(5);
-    for (let i = 0; i < 5; i++) {
+    await expect(links).toHaveCount(6);
+    for (let i = 0; i < 6; i++) {
       await expect(links.nth(i)).toBeVisible();
     }
   });
