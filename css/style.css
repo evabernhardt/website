@@ -537,9 +537,17 @@ h2 {
   margin-top: 8px;
 }
 
+.qualifikations-badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  align-items: center;
+  margin-top: 24px;
+}
+
 .qualifikations-badge {
-  width: 90px;
-  height: 90px;
+  width: 110px;
+  height: 110px;
   object-fit: contain;
 }
 
